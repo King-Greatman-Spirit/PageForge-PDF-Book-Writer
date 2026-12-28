@@ -1,0 +1,62 @@
+{
+  "title": "Quiet Strength",
+  "subtitle": "A 3-Day Reflection on Courage, Clarity & Grace",
+  "theme": "navy",
+  "closing_note": "Small steps, taken daily, change a life.",
+  "entries": [
+    {
+      "title": "Day 1 — Begin Again",
+      "sections": [
+        {
+          "heading": "Reading",
+          "paras": ["Every morning arrives with a quiet invitation: begin again. Yesterday does not get the final word over today."]
+        },
+        {
+          "heading": "Reflection",
+          "paras": [
+            "What would change if you treated today as a fresh page rather than a continuation of old worries?",
+            "Write down one small act of courage you can take before evening."
+          ]
+        },
+        {
+          "heading": "Practice",
+          "paras": ["Pause for two minutes, breathe deeply, and choose one intentional step forward."]
+        }
+      ]
+    },
+    {
+      "title": "Day 2 — Small Steps",
+      "sections": [
+        {
+          "heading": "Reading",
+          "paras": ["Great things are rarely built in a single day. They are formed by faithful, unremarkable steps repeated with care."]
+        },
+        {
+          "heading": "Reflection",
+          "paras": ["Where in your life is consistency trying to tell you something important?"]
+        },
+        {
+          "heading": "Practice",
+          "paras": ["Complete one task you have been postponing — however small — and notice how momentum follows."]
+        }
+      ]
+    },
+    {
+      "title": "Day 3 — Quiet Strength",
+      "sections": [
+        {
+          "heading": "Reading",
+          "paras": ["Strength is not always loud. Sometimes the strongest thing a person can do is stay gentle, stay steady, and keep going."]
+        },
+        {
+          "heading": "Reflection",
+          "paras": ["Who has shown you quiet strength? What did they do that stayed with you?"]
+        },
+        {
+          "heading": "Practice",
+          "paras": ["Send a short note of encouragement to someone who needs to hear it today."]
+        }
+      ]
+    }
+  ]
+}

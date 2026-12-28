@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "name": "Sample 365-Day Reading Plan",
+  "description": "Generic day-to-passage plan template. Replace entries with your own reading schedule.",
+  "days": {
+    "1": { "morning": "Chapter 1", "evening": "Chapter 2" },
+    "2": { "morning": "Chapter 3", "evening": "Chapter 4" },
+    "3": { "morning": "Chapter 5", "evening": "Chapter 6" }
+  }
+}
